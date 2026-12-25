@@ -65,7 +65,7 @@ CSRF_TRUSTED_ORIGINS = os.environ.get(
 
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
-STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
+STATICFILES_STORAGE = "django.contrib.staticfiles.storage.StaticFilesStorage"
 
 if not DEBUG:
     SESSION_COOKIE_SECURE = True
